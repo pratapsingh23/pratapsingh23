@@ -1,40 +1,47 @@
-# Hi, I'm Pratap Singh 👋
+<div align="center">
 
-**Learning Data Science & turning raw data into actionable insights.**
+# Pratap Singh
 
-I'm building my data science skills by working with real datasets, exploratory analysis, machine learning, and Python.
+**Data Science Learner · Python · SQL · Machine Learning**
 
-## 🧰 Tools & Technologies
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratap-singh-494225400)
+[![Unstop](https://img.shields.io/badge/Unstop-FF4F00?style=flat-square&logoColor=white)](https://unstop.com/u/pratasin50644)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pratapsingh23)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+</div>
 
-## 🚀 Featured Projects
+## About
 
-### [UK Road Accident Severity Prediction](https://github.com/pratapsingh23/uk-road-accident-severity-prediction)
+I am learning data science and using Python to transform raw data into clear insights and practical machine learning solutions.
 
-Analysis of UK road accident data and a machine learning model to predict accident severity.
+## Tech Stack
 
-### [Countries State Analysis](https://github.com/pratapsingh23/countries_state_analysis)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+</p>
 
-A comprehensive exploratory data analysis of countries, covering population, external debt, area, and other indicators.
+## Featured Projects
 
-## 🌱 Currently Learning
+| Project | About | Tools |
+| --- | --- | --- |
+| [UK Road Accident Severity Prediction](https://github.com/pratapsingh23/uk-road-accident-severity-prediction) | Predict road accident severity using UK accident data | Python, Pandas, scikit-learn |
+| [Countries State Analysis](https://github.com/pratapsingh23/countries_state_analysis) | Explore population, debt, area, and other country indicators | Python, Pandas, NumPy |
 
-- Python for data analysis
-- Pandas and NumPy
-- SQL
-- Scikit-learn and machine learning fundamentals
+## Currently Exploring
 
-## 📫 Connect
+```text
+Data Analysis  ████████████░░░░  Advanced basics
+SQL            ██████████░░░░░░  Exploring
+Machine Learning ████████░░░░░░░  Learning
+```
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratap-singh-494225400)
-[![Unstop](https://img.shields.io/badge/Unstop-FF4F00?style=for-the-badge&logoColor=white)](https://unstop.com/u/pratasin50644)
+<div align="center">
 
----
+**Turning curiosity into data-driven insights.**
 
-<sub>Always learning. Always exploring data.</sub>
+</div>
