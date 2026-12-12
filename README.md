@@ -40,7 +40,3 @@ A comprehensive exploratory data analysis of countries, covering population, ext
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratap-singh-494225400)
 [![Unstop](https://img.shields.io/badge/Unstop-FF4F00?style=for-the-badge&logoColor=white)](https://unstop.com/u/pratasin50644)
-
----
-
-<sub>Always learning. Always exploring data.</sub>
