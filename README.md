@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Pratap Singh 👋
 
-<!--
-**pratapsingh23/pratapsingh23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Learning Data Science & turning raw data into actionable insights.**
 
-Here are some ideas to get you started:
+I'm building my data science skills by working with real datasets, exploratory analysis, machine learning, and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tools & Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+## 🚀 Featured Projects
+
+### [UK Road Accident Severity Prediction](https://github.com/pratapsingh23/uk-road-accident-severity-prediction)
+
+Analysis of UK road accident data and a machine learning model to predict accident severity.
+
+### [Countries State Analysis](https://github.com/pratapsingh23/countries_state_analysis)
+
+A comprehensive exploratory data analysis of countries, covering population, external debt, area, and other indicators.
+
+## 🌱 Currently Learning
+
+- Python for data analysis
+- Pandas and NumPy
+- SQL
+- Scikit-learn and machine learning fundamentals
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratap-singh-494225400)
+[![Unstop](https://img.shields.io/badge/Unstop-FF4F00?style=for-the-badge&logoColor=white)](https://unstop.com/u/pratasin50644)
+
+---
+
+<sub>Always learning. Always exploring data.</sub>
