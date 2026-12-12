@@ -4,7 +4,7 @@
 
 I'm building my data science skills by working with real datasets, exploratory analysis, visualization, machine learning, and Python.
 
-## 🧰 Tools & Technologies
+## Tools & Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -17,7 +17,7 @@ I'm building my data science skills by working with real datasets, exploratory a
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### [UK Road Accident Severity Prediction](https://github.com/pratapsingh23/uk-road-accident-severity-prediction)
 
@@ -27,7 +27,7 @@ Analysis of UK road accident data and a machine learning model to predict accide
 
 A comprehensive exploratory data analysis of countries, covering population, external debt, area, and other indicators.
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Python for data analysis
 - Pandas and NumPy
@@ -36,7 +36,7 @@ A comprehensive exploratory data analysis of countries, covering population, ext
 - Matplotlib and Seaborn for data visualization
 - Databricks and Google Colab
 
-## 📫 Connect
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratap-singh-494225400)
 [![Unstop](https://img.shields.io/badge/Unstop-FF4F00?style=for-the-badge&logoColor=white)](https://unstop.com/u/pratasin50644)
