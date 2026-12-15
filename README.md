@@ -19,13 +19,14 @@ I'm building my data science skills by working with real datasets, exploratory a
 
 ## Featured Projects
 
-### [UK Road Accident Severity Prediction](https://github.com/pratapsingh23/uk-road-accident-severity-prediction)
+### [UK Road Accident Severity Prediction](https://github.com/impratapsingh23/uk-road-accident-severity-prediction)
 
 Analysis of UK road accident data and a machine learning model to predict accident severity.
 
-### [Countries State Analysis](https://github.com/pratapsingh23/countries_state_analysis)
+### [IPL Data Analytics](https://github.com/impratapsingh23/ipl-analytics-2027)
 
-A comprehensive exploratory data analysis of countries, covering population, external debt, area, and other indicators.
+Ball-by-ball IPL data exploration, auction insights, and visual breakdowns built on Cricsheet datasets.
+
 
 ## Currently Learning
 
@@ -38,5 +39,6 @@ A comprehensive exploratory data analysis of countries, covering population, ext
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratap-singh-494225400)
-[![Unstop](https://img.shields.io/badge/Unstop-FF4F00?style=for-the-badge&logoColor=white)](https://unstop.com/u/pratasin50644)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/impratapsingh23)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/impratapsingh23)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/impratapsingh23)
